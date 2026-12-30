@@ -155,7 +155,7 @@ This is a demonstration project for educational purposes. Feel free to fork and 
 
 ## Acknowledgments
 
-- Built with [Google ADK](https://github.com/google/adk)
+- Built with [Google ADK](https://adk.dev)
 - Powered by [LiteLLM](https://github.com/BerriAI/litellm)
 - Models provided by [OpenRouter](https://openrouter.ai)
 
